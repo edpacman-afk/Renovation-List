@@ -1,128 +1,189 @@
-<!DOCTYPE HTML>
-<!--
-	
--->
-<html>
-	<head>
-		<title>Eric's Renovation List</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Eric's Renovation List</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body id="top">
+	<svg class="sprite" aria-hidden="true"><symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M3 6l1.2 1.2L6.5 5M3 12l1.2 1.2L6.5 11M3 18l1.2 1.2L6.5 17"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M7 2.5h10v19H7zM10.5 18.5h3"/></symbol><symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2.5L5 13.5h6l-1 8 9-11.5h-6z"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M6 2.5h8l5 5v14H6zM14 2.5v5h5M12.5 11v7M9.5 15l3 3 3-3"/></symbol><symbol id="i-folder" viewBox="0 0 24 24"><path d="M2.5 5h6.5l2 2.5h10.5V19.5h-19zM2.5 11h19"/></symbol><symbol id="i-offline" viewBox="0 0 24 24"><path d="M3 3l18 18M5 12.5a10 10 0 0 1 4-2.3M19 12.5a10 10 0 0 0-5.5-2.7M8.5 16a5 5 0 0 1 6-.6M2 9a14 14 0 0 1 4-2.6M22 9A14 14 0 0 0 10 5.2M12 19.5h.1"/></symbol><symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l2.2 6.3L20.5 11.5l-6.3 2.2L12 20l-2.2-6.3L3.5 11.5l6.3-2.2zM19 3v4M17 5h4"/></symbol><symbol id="i-crane" viewBox="0 0 24 24"><path d="M7 21.5V6.5M4 21.5h6M3 6.5h18M7 6.5L10 2.5 18 6.5M7 11l-2.5-4.5M18 6.5V12M16 12h4v3.5h-4z"/></symbol><symbol id="i-building" viewBox="0 0 24 24"><path d="M5 21.5V3h14v18.5M3 21.5h18M9 7.5h1.5M13.5 7.5H15M9 11.5h1.5M13.5 11.5H15M10 21.5V16h4v5.5"/></symbol><symbol id="i-hammer" viewBox="0 0 24 24"><path d="M3 20.5L12 11.5M10 6.5l7.5 7.5M8.5 8c0-3.5 3-5 6-5l5 5.5 1.5 1-3.5 3.5"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><path d="M6 3h9v5M6 3v18h6M9 8h3M9 12h2M16.5 11.5a4 4 0 1 1 0 8a4 4 0 0 1 0-8zM19.5 18.5l2.5 2.5"/></symbol><symbol id="i-wrench" viewBox="0 0 24 24"><path d="M21 7a5 5 0 0 1-6.7 5L7.5 19.5a2.1 2.1 0 0 1-3-3L12 9.7A5 5 0 0 1 17 3l-2.5 3 .5 3 3 .5z"/></symbol><symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4"/></symbol><symbol id="i-bars" viewBox="0 0 24 24"><path d="M4 21V11h4v10M10 21V4h4v17M16 21v-7h4v7M2.5 21h19"/></symbol><symbol id="i-bill" viewBox="0 0 24 24"><path d="M5 2.5h14v19l-2.3-1.6-2.3 1.6-2.4-1.6-2.3 1.6-2.4-1.6L5 21.5zM8.5 8h7M8.5 12h7"/></symbol><symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3zM12 10a3.5 3.5 0 1 1 0 7a3.5 3.5 0 0 1 0-7z"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3L3 10.5l7 3 3 7zM10 13.5L21 3"/></symbol><symbol id="i-gauge" viewBox="0 0 24 24"><path d="M3 19a9.5 9.5 0 1 1 18 0zM12 17l4-6"/></symbol><symbol id="i-calc" viewBox="0 0 24 24"><path d="M5 2.5h14v19H5zM8 6h8v3.5H8zM8.5 13.5h.1M12 13.5h.1M15.5 13.5h.1M8.5 17.5h.1M12 17.5h.1M15.5 17.5h.1"/></symbol></svg>
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+	<header>
+		<a class="brand" href="#top" aria-label="EDP, back to top">
+			<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4h11L22 9.5 12 21 2 9.5zM2 9.5h20M8.5 9.5 12 21l3.5-11.5L12 4z"/></svg><span>EDP</span></a>
+		<nav aria-label="Main">
+			<a href="#reno">Reno</a>
+			<a href="#buildflow">BuildFlow</a>
+			<a href="#coc">COC</a>
+			<a href="#privacy">Privacy</a>
+			<a href="#contact">Contact</a>
+		</nav>
+	</header>
 
-				<!-- Header -->
-					<header id="header">
-						<div class="logo">
-							<span class="icon fa-gem"></span>
-						</div>
-						<div class="content">
-							<div class="inner">
-								<h1>EDP</h1>
-								<p>A site dedicated to Eric's Apps</p>
-							</div>
-						</div>
-						<nav>
-							<ul>
-								<li><a href="#reno">Reno</a></li>
-								<li><a href="#coc">  COC  </a></li>
-								<li><a href="#privacy">Privacy</a></li>
-								<li><a href="#contact">Contact</a></li>
-								<!--<li><a href="#elements">Elements</a></li>-->
-							</ul>
-						</nav>
-					</header>
+	<main>
+		<!-- Top of the page -->
+		<section class="hero" id="hero">
+			<svg class="rings" viewBox="0 0 1024 1024" aria-hidden="true"><path d="M386 859A370 370 0 1 1 881 498"/><path d="M838 482l44 18-44 24z"/><path class="in" d="M450 806A303 303 0 1 0 408 229"/></svg>
+			<div class="wrap">
+				<div class="say">
+					<p class="site"><b>EDP</b> A site dedicated to Eric's Apps</p>
+					<h1><span>Walk the unit.</span> <span>Check it off.</span> <span>Send the scope.</span></h1>
+					<p class="sub">Renovation List turns a site walk into a checklist your team can work from.</p>
+					<p class="go"><a class="btn" href="#how">See how it works</a><a href="#reno">About Reno List</a></p>
+				</div>
+				<div class="phones">
+					<img class="a" src="images/screen-projects.svg" width="420" height="874" alt="The app's list of projects, with made-up units">
+					<img class="b" src="images/screen-trades.svg" width="420" height="874" alt="A project with its ten trades">
+					<img class="c" src="images/screen-items.svg" width="420" height="874" alt="A checklist with items checked off">
+				</div>
+			</div>
+		</section>
 
-				<!-- Main -->
-					<div id="main">
+		<!-- Renovation List -->
+		<section id="reno">
+			<div class="wrap intro">
+				<div data-r>
+					<h2>Reno List</h2>
+					<p class="lead">Renovation List is the fast and simple way to document project scopes, site walks, and field notes directly from your phone or tablet.  Designed for contractors, project managers, estimators, inspectors and field teams.  The app helps you keep all project details organized in one place.</p>
+					<p>Create detailed scope notes in seconds, organize projects by property or client, and quickly export your information when it's time to share with your team or customers.</p>
+				</div>
+				<img data-r src="images/pic01.jpg" width="960" height="320" alt="Turnaround Solutions Renovation Checklist">
+			</div>
+		</section>
 
-						<!-- Renovation List -->
-							<article id="reno">
-								<h2 class="major">Reno List</h2>
-								<span class="image main"><img src="images/pic01.jpg" alt="" /></span>
-								<p>Renovation List is the fast and simple way to document project scopes, site walks, and field notes directly from your phone or tablet.  Designed for contractors, project managers, estimators, inspectors and field teams.  The app helps you keep all project details organized in one place.</p>
-								<p>Create detailed scope notes in seconds, organize projects by property or client, and quickly export your information when it's time to share with your team or customers.</p>
-								<p>Key Features:</p>
-								<p>- Create and organize unlimited project scope notes</p>
-								<p>- Store all project information locally on your device</p>
-								<p>- Fast and simple note-taking interface designed for field use</p>
-								<p>- Export notes as PDF or TXT files</p>
-								<p>- Backup projects with Google Drive integration</p>
-								<p>- Organize notes by project, unit, or property</p>
-								<p>- Access your project information anytime, even offline</p>
-								<p>- Clean, easy-to-use interface optimized for productivity</p>
-								<p>Perfect For:</p>
-								<p>- Construction projects</p>
-								<p>- Property management</p>
-								<p>- Renovation scopes</p>
-								<p>- Site inspections</p>
-								<p>- Maintenance documentation</p>
-								<p>- Estimating and bidding</p>
-							</article>
+		<!-- How it works: the screens are drawn from the app's code, with a made-up unit -->
+		<section id="how" aria-label="How it works">
+			<article class="step ice">
+				<div class="wrap">
+					<div class="words" data-r><h3>Start with the unit</h3><p>Enter the address, bedrooms and bathrooms. The room choices are set up to match.</p></div>
+					<img class="phone" data-r src="images/screen-new.svg" width="420" height="874" alt="Starting a project: an address, bedrooms and bathrooms">
+				</div>
+			</article>
+			<article class="step org">
+				<div class="wrap">
+					<div class="words" data-r><h3>Walk it trade by trade</h3><p>Ten trades, from demo to flooring, each showing how many items you’ve checked.</p></div>
+					<img class="phone" data-r src="images/screen-trades.svg" width="420" height="874" alt="A project with its ten trades and how many items are checked in each">
+				</div>
+			</article>
+			<article class="step nav">
+				<div class="wrap">
+					<div class="words" data-r><h3>Say what each item needs</h3><p>Install new, repair, remove and reinstall, haul away or leave as is. Then add a quantity, rooms, notes and photos.</p></div>
+					<img class="phone" data-r src="images/screen-items.svg" width="420" height="874" alt="A checklist with items checked off, each with an action, quantity, rooms, notes and photos">
+				</div>
+			</article>
+			<article class="step pap">
+				<div class="wrap">
+					<div class="words" data-r><h3>Send the scope</h3><p>Export the finished checklist as a PDF or a text file.</p></div>
+					<img class="sheet" data-r src="images/screen-pdf.svg" width="612" height="792" alt="The PDF report made from a checklist">
+				</div>
+			</article>
+		</section>
 
-						<!-- COC -->
-							<article id="coc">
-								<h2 class="major">COC</h2>
-								<span class="image main"><img src="images/pic02.jpg" alt="" /></span>
-								<p>In progress</p>
-							</article>
+		<section class="features">
+			<div class="wrap">
+				<h2>Key Features:</h2>
+				<ul class="cards">
+					<li data-r><svg aria-hidden="true"><use href="#i-list"/></svg><span>Create and organize unlimited project scope notes</span></li>
+					<li data-r><svg aria-hidden="true"><use href="#i-phone"/></svg><span>Store all project information locally on your device</span></li>
+					<li data-r><svg aria-hidden="true"><use href="#i-bolt"/></svg><span>Fast and simple note-taking interface designed for field use</span></li>
+					<li data-r><svg aria-hidden="true"><use href="#i-file"/></svg><span>Export notes as PDF or TXT files</span></li>
+					<li data-r><svg aria-hidden="true"><use href="#i-folder"/></svg><span>Organize notes by project, unit, or property</span></li>
+					<li data-r><svg aria-hidden="true"><use href="#i-offline"/></svg><span>Access your project information anytime, even offline</span></li>
+					<li data-r><svg aria-hidden="true"><use href="#i-spark"/></svg><span>Clean, easy-to-use interface optimized for productivity</span></li>
+				</ul>
+			</div>
+		</section>
+		<section class="uses">
+			<div class="wrap">
+				<h2>Perfect For:</h2>
+				<ul>
+					<li data-r><svg aria-hidden="true"><use href="#i-crane"/></svg><span>Construction projects</span></li>
+					<li data-r><svg aria-hidden="true"><use href="#i-building"/></svg><span>Property management</span></li>
+					<li data-r><svg aria-hidden="true"><use href="#i-hammer"/></svg><span>Renovation scopes</span></li>
+					<li data-r><svg aria-hidden="true"><use href="#i-search"/></svg><span>Site inspections</span></li>
+					<li data-r><svg aria-hidden="true"><use href="#i-wrench"/></svg><span>Maintenance documentation</span></li>
+					<li data-r><svg aria-hidden="true"><use href="#i-calc"/></svg><span>Estimating and bidding</span></li>
+				</ul>
+			</div>
+		</section>
 
-						<!-- Privacy Policy -->
-							<article id="privacy">
-								<h2 class="major">Privacy Policy</h2>
-								<span class="image main"><img src="images/pic03.jpg" alt="" /></span>
-								<p>Effective Date: December 28, 2026</p>
-								<p>Thank you for using TAS Renovation List. Your privacy is important to us. This Privacy Policy explains how information is handled when you use the App, Information We Collect.  The App is designed to minimize data collection.</p>  
-								<p>Information Stored Locally: Project information, notes, photos, and related content created within the App are stored locally on your device unless you choose to export or back up your data.</p>
-								<p>Team Sync: If you turn on Team Sync, your project details (address, checklist items, rooms and notes) are copied to the app's shared database in Apple iCloud, so that people who use the same team code can see and update them. Anyone with the team code can see those projects. Photos are not synced. If you don't set a team code, your projects stay on your device.</p>
-								<p>Location and Camera: The app uses your location only to fill in the property address, which is saved in the project and copied to the shared database if you use Team Sync. It uses the camera only to add photos to checklist items.</p>
-								<p>Automatically Collected Information: The App may collect limited technical information such as crash reports and basic diagnostic data provided by Apple to help improve app stability and performance.</p>
-								<p>How We Use Information: Any information collected is used only to provide and maintain app functionality, enable file export, and backup features, improve app performance and reliability, and troubleshoot technical issues.</p>
-								<p>Data Storage and Security: Your project data is primarily stored on your device.  We take reasonable measures to protect your information, but no method of electronic storage or transmission is completely secure.</p>
-								<p>Third-Party Services: The app may use third-party services (Apple App Store services and Google Drive API services), these services have their own privacy policies and terms..</p>
-								<p>Children's Privacy: The app is not directed toward children under the age of 13, and we do not knowingly collect personal information from children.</p>
-								<p>Your Choices: You may delete your data direcly from the App, and stop using the App at any time.</p>
-								<p>Changes to This Privacy Policy: We may update this Privacy Policy from time to time.  Any updats will be reflected by revising the effective date above.</p>
-							</article>
+		<!-- BuildFlow: the screens are drawn from its code, with a made-up job and no dollar amounts -->
+		<section id="buildflow">
+			<div class="wrap">
+				<div class="top" data-r>
+					<h2>BuildFlow</h2>
+					<div><p class="lead">A web app for running construction jobs, from the first bid to the last invoice.</p>
+					<p>It opens in a browser. It’s a separate product from the Renovation List iPhone app.</p></div>
+				</div>
+				<div class="screens">
+					<img class="win" data-r src="images/web-bid.svg" width="1280" height="800" alt="BuildFlow's guided bid: a question on the left, and the items its answers add on the right">
+					<img class="log" data-r src="images/web-log.svg" width="520" height="620" alt="Adding a daily log in BuildFlow, with weather, hours, crew, notes and photos">
+				</div>
+				<ul>
+					<li data-r><svg aria-hidden="true"><use href="#i-list"/></svg><h3>Guided bids</h3><p>Answer a question at a time and the line items fill in, sorted by room. Print the bid or download it as Excel.</p></li>
+					<li data-r><svg aria-hidden="true"><use href="#i-swap"/></svg><h3>Change orders</h3><p>Approve one and the job’s contract price goes up with it.</p></li>
+					<li data-r><svg aria-hidden="true"><use href="#i-bars"/></svg><h3>Budgets</h3><p>List materials by supplier and see what’s left for labor.</p></li>
+					<li data-r><svg aria-hidden="true"><use href="#i-bill"/></svg><h3>Bills</h3><p>Keep each bill with its attachments, and see what’s ready to pay.</p></li>
+					<li data-r><svg aria-hidden="true"><use href="#i-camera"/></svg><h3>Daily logs</h3><p>Weather, hours, crew, notes and photos from the site.</p></li>
+					<li data-r><svg aria-hidden="true"><use href="#i-folder"/></svg><h3>Files</h3><p>Plans, permits, certificates of completion and contracts, in folders on every job.</p></li>
+					<li data-r><svg aria-hidden="true"><use href="#i-send"/></svg><h3>Invoices</h3><p>Bill a percentage of the estimate, then track what’s been paid.</p></li>
+					<li data-r><svg aria-hidden="true"><use href="#i-gauge"/></svg><h3>Dashboard</h3><p>Every active job in one table, with its progress, dates and costs.</p></li>
+				</ul>
+			</div>
+		</section>
 
-						<!-- Contact -->
-							<article id="contact">
-								<h2 class="major">Contact</h2>
-								<form method="post" action="#">
-									<div class="fields">
-										<div class="field half">
-											<label for="name">Name</label>
-											<input type="text" name="name" id="name" />
-										</div>
-										<div class="field half">
-											<label for="email">Email</label>
-											<input type="text" name="email" id="email" />
-										</div>
-										<div class="field">
-											<label for="message">Message</label>
-											<textarea name="message" id="message" rows="4"></textarea>
-										</div>
-									</div>
-									<ul class="actions">
-										<li><input type="submit" value="Send Message" class="primary" /></li>
-										<li><input type="reset" value="Reset" /></li>
-									</ul>
-								</form>
-								<ul class="icons">
-									<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-									<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-									<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-									<li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-								</ul>
-								<p>Email us at: edpacman@msn.com</p>
-							</article>
+		<!-- COC -->
+		<section id="coc">
+			<div class="wrap" data-r>
+				<h2>COC</h2>
+				<p>In progress</p>
+			</div>
+		</section>
 
-						<!-- Elements -->
-							<article id="elements">
+		<!-- Privacy Policy: Apple checks this text, so keep the #privacy address working -->
+		<section id="privacy">
+			<div class="wrap policy">
+				<div class="side">
+					<h2>Privacy Policy</h2>
+					<p>Effective Date: December 28, 2026</p>
+					<img src="images/pic03.jpg" width="960" height="320" alt="" loading="lazy">
+				</div>
+				<div class="text">
+				<p>Thank you for using TAS Renovation List. Your privacy is important to us. This Privacy Policy explains how information is handled when you use the App, Information We Collect.  The App is designed to minimize data collection.</p>
+				<p><strong>Information Stored Locally:</strong> Project information, notes, photos, and related content created within the App are stored locally on your device unless you export it or turn on Team Sync.</p>
+				<p><strong>Team Sync:</strong> If you turn on Team Sync, your project details (address, checklist items, rooms and notes) are copied to the app's shared database in Apple iCloud, so that people who use the same team code can see and update them. Anyone with the team code can see those projects. Photos are not synced. If you don't set a team code, your projects stay on your device.</p>
+				<p><strong>Location and Camera:</strong> The app uses your location only to fill in the property address, which is saved in the project and copied to the shared database if you use Team Sync. It uses the camera only to add photos to checklist items.</p>
+				<p><strong>Automatically Collected Information:</strong> The App may collect limited technical information such as crash reports and basic diagnostic data provided by Apple to help improve app stability and performance.</p>
+				<p><strong>How We Use Information:</strong> Any information collected is used only to provide and maintain app functionality, enable file export and Team Sync, improve app performance and reliability, and troubleshoot technical issues.</p>
+				<p><strong>Data Storage and Security:</strong> Your project data is primarily stored on your device.  We take reasonable measures to protect your information, but no method of electronic storage or transmission is completely secure.</p>
+				<p><strong>Third-Party Services:</strong> The app may use third-party services (Apple App Store services), these services have their own privacy policies and terms..</p>
+				<p><strong>Children's Privacy:</strong> The app is not directed toward children under the age of 13, and we do not knowingly collect personal information from children.</p>
+				<p><strong>Your Choices:</strong> You may delete your data direcly from the App, and stop using the App at any time.</p>
+				<p><strong>Changes to This Privacy Policy:</strong> We may update this Privacy Policy from time to time.  Any updats will be reflected by revising the effective date above.</p>
+				</div>
+			</div>
+		</section>
+
+		<!-- Contact -->
+		<section id="contact">
+			<div class="wrap policy">
+				<div class="side">
+					<h2>Contact</h2>
+					<p>Email us at: <a href="mailto:edpacman@msn.com">edpacman@msn.com</a></p>
+				</div>
+				<form id="contact-form" action="mailto:edpacman@msn.com" method="post" enctype="text/plain">
+					<div><label for="name">Name</label><input type="text" name="name" id="name" autocomplete="name"></div>
+					<div><label for="email">Email</label><input type="email" name="email" id="email" autocomplete="email"></div>
+					<div class="full"><label for="message">Message</label><textarea name="message" id="message" rows="5" required></textarea></div>
+					<div class="full row"><button type="submit">Send Message</button><button type="reset" class="plain">Reset</button></div>
+					<p class="full note">Send Message opens your email app with the message filled in.</p>
+				</form>
+			</div>
+		</section>
+
+		<!-- Template samples, shown only at the #elements address, as before -->
+		<article id="elements">
 								<h2 class="major">Elements</h2>
 
 								<section>
@@ -362,25 +423,44 @@ print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
 								</section>
 
 							</article>
+	</main>
 
-					</div>
+	<footer>
+		<p>&copy; Eric Padilla: <a href="https://turnaroundsolutions.com">TAS</a>.</p>
+	</footer>
 
-				<!-- Footer -->
-					<footer id="footer">
-						<p class="copyright">&copy; Eric Padilla: <a href="https://turnaroundsolutions.com">TAS</a>.</p>
-					</footer>
-
-			</div>
-
-		<!-- BG -->
-			<div id="bg"></div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+	<script>
+	{
+		// Movement as you scroll. Without this script, or with reduced motion, everything simply stays in place.
+		const root = document.documentElement, hero = document.getElementById('hero');
+		if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+			root.classList.add('moves');
+			const seen = new IntersectionObserver(list => list.forEach(e => {
+				if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); }
+			}), { rootMargin: '0px 0px -8% 0px' });
+			document.querySelectorAll('[data-r]').forEach(el => seen.observe(el));
+			let due = false;
+			addEventListener('scroll', () => {
+				if (due) return;
+				due = true;
+				requestAnimationFrame(() => {
+					due = false;
+					const far = Math.min(1, scrollY / hero.offsetHeight);
+					if (far < 1) hero.style.setProperty('--s', far.toFixed(3));
+				});
+			}, { passive: true });
+		}
+	}
+	{
+		// A static page can't send mail itself, so hand the message to the visitor's email app.
+		const form = document.getElementById('contact-form');
+		form.addEventListener('submit', e => {
+			e.preventDefault();
+			const v = n => form.elements[n].value.trim();
+			const body = [v('message'), '', v('name'), v('email')].join('\r\n').trim();
+			location.href = 'mailto:edpacman@msn.com?subject=' + encodeURIComponent("Message from Eric's Renovation List") + '&body=' + encodeURIComponent(body);
+		});
+	}
+	</script>
+</body>
 </html>
