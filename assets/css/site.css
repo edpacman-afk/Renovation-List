@@ -147,7 +147,7 @@ footer a{display:inline-block;padding-block:10px}
 @media(max-width:760px){
 	.intro,.policy{grid-template-columns:minmax(0,1fr)}
 	.uses ul{grid-template-columns:repeat(2,minmax(0,1fr))}
-	#privacy .side img{aspect-ratio:3/1}
+	#privacy .side img{aspect-ratio:2/1}
 	#coc{min-height:380px}
 	.hero{background:linear-gradient(#0b1c28 25%,#0b1c28b0),#0b1c28 url(../../images/hero.jpg) center/cover}
 	.hero .wrap{display:block;height:auto}
